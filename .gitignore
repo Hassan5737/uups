@@ -1,0 +1,19 @@
+# Foundry
+out/
+cache/
+broadcast/
+coverage/
+lcov.info
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editors
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
